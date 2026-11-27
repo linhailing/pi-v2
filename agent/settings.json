@@ -9,10 +9,14 @@
     "npm:pi-chrome-connector",
     "npm:awesome-pi-themes",
     "npm:pi-footer",
-    "npm:@vtstech/pi-long-term-memory",
     "git:github.com/vaayne/agent-kit",
-    "npm:billion-context",
-    "npm:simvyn"
+    "npm:simvyn",
+    "npm:@rohaquinlop/pi-deepseek-cache",
+    "npm:pi-prompt-diet",
+    "npm:@oguzhaneren/pi-shunt",
+    "npm:pi-downshift",
+    "npm:pi-context-diet",
+    "git:github.com/acoyfellow/pi-frugal"
   ],
   "theme": "princess-nam-rom",
   "compat": {
